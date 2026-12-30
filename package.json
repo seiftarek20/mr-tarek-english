@@ -1,0 +1,6 @@
+{
+  "name": "mr-tarek-english",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@vercel/schedules": "^0.1.0" }
+}
